@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../frontend/assets/logo/logo1.jpeg">
+
+<title>Sumaar Quiz Contest | Instructions</title>
+
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/theme.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="instruction-container">
+
+<header class="instruction-header">
+
+<a href="dashboard.html" class="logo">
+
+Sumaar<span>Quiz</span>Contest
+
+</a>
+
+<div class="candidate-mini">
+
+<i class="fa-solid fa-circle-user"></i>
+
+<span id="studentName">
+
+Student
+
+</span>
+
+</div>
+
+</header>
+
+<div class="instruction-grid">
+
+<!-- Candidate Card -->
+
+<div class="card">
+
+<h2>
+
+Candidate Information
+
+</h2>
+
+<br>
+
+<p>
+
+<strong>Name :</strong>
+
+<span id="candidateName">
+
+Student
+
+</span>
+
+</p>
+
+<br>
+
+<p>
+
+<strong>College :</strong>
+
+<span id="candidateCollege">
+
+Velammal College
+
+</span>
+
+</p>
+
+<br>
+
+<p>
+
+<strong>Department :</strong>
+
+<span id="candidateDept">
+
+Information Technology
+
+</span>
+
+</p>
+
+<br>
+
+<p>
+
+<strong>Assessment :</strong>
+
+<span id="candidateAssessment">
+
+Placement Assessment
+
+</span>
+
+</p>
+
+</div>
+
+<!-- Assessment Info -->
+
+<div class="card">
+
+<h2>
+
+Assessment Details
+
+</h2>
+
+<br>
+
+<div class="assessment-info">
+
+<div>
+
+<h3>30</h3>
+
+<p>Questions</p>
+
+</div>
+
+<div>
+
+<h3>30</h3>
+
+<p>Minutes</p>
+
+</div>
+
+</div>
+
+<br>
+
+<div class="assessment-info">
+
+<div>
+
+<h3>3</h3>
+
+<p>Rounds</p>
+
+</div>
+
+<div>
+
+<h3>50%</h3>
+
+<p>Pass Mark</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ===================================== -->
+<!-- ASSESSMENT RULES -->
+<!-- ===================================== -->
+
+<div class="card rules-card">
+    
+    <h2>
+        <i class="fa-solid fa-circle-info"></i>
+        Assessment Rules
+    </h2>
+
+    <ul class="rules-list">
+
+        <li>
+            <i class="fa-solid fa-check"></i>
+            Do not refresh or close the browser during the assessment.
+        </li>
+
+        <li>
+            <i class="fa-solid fa-clock"></i>
+            The timer starts immediately after clicking "Begin Assessment".
+        </li>
+
+        <li>
+            <i class="fa-solid fa-list-check"></i>
+            Complete all 3 rounds (Easy → Medium → Hard).
+        </li>
+
+        <li>
+            <i class="fa-solid fa-ban"></i>
+            Only one assessment attempt is allowed.
+        </li>
+
+        <li>
+            <i class="fa-solid fa-chart-line"></i>
+            Results will be shown immediately after submission.
+        </li>
+
+        <li>
+            <i class="fa-solid fa-award"></i>
+            Certificate is available only after successful completion.
+        </li>
+
+    </ul>
+
+</div>
+
+<!-- ===================================== -->
+<!-- IMPORTANT NOTICE -->
+<!-- ===================================== -->
+
+<div class="card warning-card">
+
+    <h3>
+
+        <i class="fa-solid fa-triangle-exclamation"></i>
+
+        Important Notice
+
+    </h3>
+
+    <br>
+
+    <p>
+
+        • Ensure you have a stable internet connection.
+
+    </p>
+
+    <p>
+
+        • Do not switch browser tabs frequently.
+
+    </p>
+
+    <p>
+
+        • Read every question carefully before answering.
+
+    </p>
+
+    <p>
+
+        • Once submitted, answers cannot be changed.
+
+    </p>
+
+</div>
+
+<!-- ===================================== -->
+<!-- AGREEMENT -->
+<!-- ===================================== -->
+
+<div class="agreement-section">
+
+    <label class="agree-label">
+
+        <input type="checkbox" id="agreeCheck">
+
+        <span>
+
+            I have read and understood all the instructions and agree to follow the assessment rules.
+
+        </span>
+
+    </label>
+
+</div>
+
+<!-- ===================================== -->
+<!-- BUTTON -->
+<!-- ===================================== -->
+
+<div class="start-section">
+
+    <button
+
+        id="beginBtn"
+
+        class="btn btn-primary pulse"
+
+        disabled>
+
+        <i class="fa-solid fa-play"></i>
+
+        Begin Assessment
+
+    </button>
+
+</div>
+
+</div>
+
+<script src="js/instructions.js"></script>
+
+</body>
+
+</html>

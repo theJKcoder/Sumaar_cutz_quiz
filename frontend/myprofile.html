@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../frontend/assets/logo/logo1.jpeg">
+
+    <title>Sumaar Quiz Contest | My Profile </title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/theme.css">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+<!-- ===================================== -->
+<!-- SIDEBAR -->
+<!-- ===================================== -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-logo">
+
+        Sumaar<span>Quiz</span><br>Contest
+
+    </div>
+
+    <ul class="sidebar-menu">
+
+        <li onclick="location.href='dashboard.html'">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li onclick="location.href='myprofile.html'">
+                <i class="fa-solid fa-user"></i>
+                My Profile
+            </a>
+        </li>
+
+        <li onclick="location.href='results.html'">
+                <i class="fa-solid fa-chart-line"></i>
+                Results
+            </a>
+        </li>
+
+        <li onclick="location.href='review.html'">
+
+            <i class="fa-solid fa-file-circle-check"></i>
+
+            Review
+
+        </li>
+
+        <!-- <li onclick="location.href='certificate.html'">
+                <i class="fa-solid fa-award"></i>
+                Certificate
+            </a>
+        </li>
+
+        <li onclick="location.href='settings.html'">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li> -->
+
+         <li onclick="logout()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+<div class="dashboard-main">
+
+    <!-- TOP BAR -->
+
+    <header class="dashboard-topbar">
+
+        <div>
+
+            <h2>My Profile</h2>
+
+            <p>View your candidate information.</p>
+
+        </div>
+
+        <div class="top-icons">
+
+            <i class="fa-solid fa-bell"></i>
+
+            <i class="fa-solid fa-circle-user"></i>
+
+        </div>
+
+    </header>
+
+    <!-- PROFILE CARD -->
+
+    <section class="profile-container">
+
+        <div class="card profile-card">
+
+            <div class="profile-avatar">
+
+                <i class="fa-solid fa-user"></i>
+
+            </div>
+
+            <h2 id="profileName">
+
+                Student
+
+            </h2>
+
+            <p id="profileEmail">
+
+                student@email.com
+
+            </p>
+
+        </div>
+
+        <!-- PERSONAL -->
+
+        <div class="card">
+
+            <h3>Personal Information</h3>
+
+            <br>
+
+            <div class="profile-grid">
+
+                <div class="profile-item">
+
+                    <strong>Full Name</strong>
+
+                    <input
+                    type="text"
+                    id="fullNameValue"
+                    value="Priya Dharshini"
+                    disabled>
+
+                </div>
+
+                <div class="profile-item">
+
+                    <strong>Email</strong>
+
+                    <input
+                    type="email"
+                    id="emailValue"
+                    value="priya@test.com"
+                    disabled>
+
+                </div>
+
+                <div class="profile-item">
+
+                    <strong>Mobile</strong>
+
+                    <input
+                    type="text"
+                    id="mobileValue"
+                    value="1234567890"
+                    disabled>
+
+                </div>
+
+                <div class="profile-item">
+
+                    <strong>Gender</strong>
+
+                    <input type="text" id="genderValue" value="-" disabled>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ACADEMIC -->
+
+        <div class="card">
+
+            <h3>Academic Information</h3>
+
+            <br>
+
+            <div class="profile-grid">
+
+                <div class="profile-item">
+
+                    <strong>College</strong>
+
+                    <input id="collegeValue" value="-" disabled>
+
+                </div>
+
+                <div class="profile-item">
+
+                    <strong>Department</strong>
+
+                    <input id="departmentValue" value="-" disabled>
+
+                </div>
+
+                <div class="profile-item">
+
+                    <strong>Year</strong>
+
+                    <input id="yearValue" value="-" disabled>
+
+                </div>
+
+                <div class="profile-item">
+
+                    <strong>Section</strong>
+
+                    <input id="sectionValue" value="-" disabled>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ASSESSMENT -->
+
+        <div class="card">
+
+            <h3>Assessment Details</h3>
+
+            <br>
+
+            <div class="profile-grid">
+
+                <div class="profile-item">
+
+                    <strong>Assessment</strong>
+
+                    <input
+                    type="text"
+                    id="categoryValue"
+                    value="-"
+                    disabled>
+
+                </div>
+
+                <div class="profile-item">
+
+                    <strong>Language</strong>
+
+                    <input type="text" id="languageValue" value="Java" disabled>
+
+                </div>
+
+                <div class="profile-item">
+
+                    <strong>Difficulty</strong>
+
+                    <input type="text" id="difficultyValue" value="Automatic" disabled>
+
+                </div>
+
+                <div class="profile-item">
+
+                    <strong>Status</strong>
+
+                    <p>Eligible</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <div class="profile-buttons">
+
+    <button
+        class="btn btn-primary"
+        id="editBtn">
+
+        <i class="fa-solid fa-pen"></i>
+
+        Edit Profile
+
+    </button>
+
+    <button
+        class="btn btn-success"
+        id="saveBtn"
+        style="display:none;">
+
+        <i class="fa-solid fa-floppy-disk"></i>
+
+        Save Changes
+
+    </button>
+
+    <button
+        class="btn btn-secondary"
+        id="cancelBtn"
+        style="display:none;">
+
+        Cancel
+
+    </button>
+</div>
+    </section>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/myprofile.js"></script>
+</body>
+</html>

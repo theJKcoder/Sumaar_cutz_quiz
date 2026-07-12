@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../frontend/assets/logo/logo1.jpeg">
+
+    <title>Sumaar Quiz Contest | Round 3</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/theme.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="assessment-layout">
+
+    <!-- ========================= -->
+    <!-- Sidebar -->
+    <!-- ========================= -->
+
+    <aside class="assessment-sidebar">
+
+        <h2 class="logo">
+
+            Sumaar<span>Quiz</span>Contest
+
+        </h2>
+
+        <div class="student-box">
+
+            <i class="fa-solid fa-circle-user fa-3x"></i>
+
+            <h3 id="studentName">
+
+                Student
+
+            </h3>
+
+            <p>
+
+                Programming Assessment
+
+            </p>
+
+        </div>
+
+        <div class="round-card">
+
+            <h3>
+
+                Current Round
+
+            </h3>
+
+            <span class="badge moderate">
+
+                Round 3 - Difficult
+
+            </span>
+
+        </div>
+
+        <div class="progress-card">
+
+            <h3>
+
+                Progress
+
+            </h3>
+
+            <div class="progress">
+
+                <div class="progress-fill" id="progressFill"
+                     style="width:10%;">
+
+                </div>
+
+            </div>
+
+            <p id="questionProgress">Question 1 of 10</p>
+
+        </div>
+        <!-- ========================= -->
+<!-- Question Palette -->
+<!-- ========================= -->
+
+<div class="palette-card">
+
+    <h3>Question Palette</h3>
+
+    <div class="question-palette" id="questionPalette">
+
+        <button class="palette-btn active">1</button>
+        <button class="palette-btn">2</button>
+        <button class="palette-btn">3</button>
+        <button class="palette-btn">4</button>
+        <button class="palette-btn">5</button>
+
+        <button class="palette-btn">6</button>
+        <button class="palette-btn">7</button>
+        <button class="palette-btn">8</button>
+        <button class="palette-btn">9</button>
+        <button class="palette-btn">10</button>
+
+    </div>
+
+</div>
+
+    </aside>
+
+    <!-- ========================= -->
+    <!-- Main Area -->
+    <!-- ========================= -->
+
+    <main class="assessment-main">
+
+        <!-- Header -->
+
+        <div class="assessment-header">
+
+            <div>
+
+                <h2 id="roundTitle">
+
+                    Round 3 - Hard
+
+                </h2>
+
+                <p id="headerProgress">Question 1 of 10</p>
+
+            </div>
+
+            <div class="timer-box">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <span id="timer">
+
+                    30:00
+
+                </span>
+
+            </div>
+
+        </div>
+
+         <!-- Question Card -->
+
+        <div class="card question-card">
+
+            <span
+                class="question-number"
+                id="questionNo">
+
+                Question 1
+
+            </span>
+
+            <h2
+                class="question-text"
+                id="questionText">
+
+            </h2>
+
+            <div
+                class="options">
+
+            </div>
+
+        </div>
+
+        <!-- Navigation -->
+
+        <div class="navigation-buttons">
+
+            <button class="btn btn-secondary">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Previous
+
+            </button>
+
+            <button class="btn btn-primary">
+
+                Save & Next
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/round3.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,2222 @@
+/* ==========================================================
+   INTELLIQUIZ PRO
+   COMPONENTS.CSS
+========================================================== */
+
+
+/* ==========================================================
+   NAVBAR
+========================================================== */
+.logo{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    font-size: 34px;
+    font-weight: 700;
+    gap: 12px;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+.sidebar-logo{
+    text-decoration: none;
+    color: white; /* or your desired color */
+    display: inline-block;
+    cursor: pointer;
+}
+
+.sidebar-logo span{
+    color: #2ea8ff; /* Keep your Quiz text blue */
+}
+.navbar{
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:var(--navbar-height);
+
+    display:flex;
+    align-items:center;
+
+    background:rgba(9,9,11,.70);
+
+    backdrop-filter:blur(20px);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    z-index:1000;
+
+}
+
+.nav-container{
+
+    width:min(92%,1280px);
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.logo{
+
+    font-size:1.8rem;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+.logo span{
+
+    color:var(--primary);
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    color:var(--text-secondary);
+
+    transition:.3s;
+
+    font-weight:500;
+
+}
+
+.nav-links a:hover{
+
+    color:white;
+
+}
+
+.nav-btn{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+.btn{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:14px 30px;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    font-weight:600;
+
+}
+
+.btn-primary{
+
+    background:var(--gradient-primary);
+
+    color:white;
+
+    box-shadow:0 0 25px rgba(59,130,246,.35);
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 30px rgba(59,130,246,.45);
+
+}
+
+.btn-secondary{
+
+    border:1px solid rgba(255,255,255,.15);
+
+    background:transparent;
+
+    color:white;
+
+}
+
+.btn-secondary:hover{
+
+    background:rgba(255,255,255,.05);
+
+}
+
+
+/* ==========================================================
+   GLASS CARD
+========================================================== */
+
+.card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    padding:30px;
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(59,130,246,.35);
+
+    box-shadow:0 15px 35px rgba(59,130,246,.15);
+
+}
+
+
+/* ==========================================================
+   HERO
+========================================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.hero-content{
+
+    width:55%;
+
+}
+
+.hero h1{
+
+    margin-bottom:25px;
+
+}
+
+.hero p{
+
+    margin-bottom:40px;
+
+    font-size:1.1rem;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+
+/* ==========================================================
+   FEATURE GRID
+========================================================== */
+
+.features{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:25px;
+
+}
+
+.feature-card{
+
+    text-align:center;
+
+}
+
+.feature-icon{
+
+    width:70px;
+
+    height:70px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    border-radius:50%;
+
+    background:rgba(59,130,246,.15);
+
+    color:var(--primary);
+
+}
+
+.feature-card h3{
+
+    margin-bottom:15px;
+
+}
+
+
+/* ==========================================================
+   FORM
+========================================================== */
+
+.form-card{
+
+    width:450px;
+
+    margin:auto;
+
+}
+
+.input-group{
+
+    margin-bottom:20px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:var(--text-secondary);
+
+}
+
+.input-group input,
+.input-group select{
+
+    width:100%;
+
+    height:55px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    color:white;
+
+    padding:0 18px;
+
+    border-radius:14px;
+
+    transition:.3s;
+
+}
+
+.input-group input:focus,
+.input-group select:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 15px rgba(59,130,246,.25);
+
+}
+
+
+/* ==========================================================
+   DASHBOARD CARDS
+========================================================== */
+
+.dashboard-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+    gap:25px;
+
+}
+
+.stat-card{
+
+    text-align:center;
+
+}
+
+.stat-card h2{
+
+    color:var(--primary);
+
+    margin-bottom:10px;
+
+}
+
+
+/* ==========================================================
+   QUIZ
+========================================================== */
+
+.quiz-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.option{
+
+    width:100%;
+
+    padding:18px 22px;
+
+    margin-bottom:18px;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.3s;
+
+    cursor:pointer;
+
+}
+
+.option:hover{
+
+    border-color:var(--primary);
+
+    transform:translateX(6px);
+
+}
+
+.option.active{
+
+    background:rgba(59,130,246,.18);
+
+    border-color:var(--primary);
+
+}
+
+
+/* ==========================================================
+   TIMER
+========================================================== */
+
+.timer{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    width:75px;
+
+    height:75px;
+
+    border-radius:50%;
+
+    background:rgba(59,130,246,.12);
+
+    border:2px solid var(--primary);
+
+    color:white;
+
+    font-weight:700;
+
+    font-size:20px;
+
+}
+
+
+/* ==========================================================
+   PROGRESS BAR
+========================================================== */
+
+.progress{
+
+    width:100%;
+
+    height:10px;
+
+    background:#1F2937;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    width:30%;
+
+    height:100%;
+
+    background:var(--gradient-primary);
+
+}
+
+
+/* ==========================================================
+   RESULT SCORE
+========================================================== */
+
+.score-circle{
+
+    width:220px;
+
+    height:220px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:48px;
+
+    font-weight:700;
+
+    color:white;
+
+    background:conic-gradient(
+
+        #3B82F6 0deg,
+        #06B6D4 320deg,
+        rgba(255,255,255,.08) 320deg
+
+    );
+
+}
+
+
+/* ==========================================================
+   REVIEW
+========================================================== */
+
+.correct{
+
+    border-left:6px solid #10B981;
+
+}
+
+.wrong{
+
+    border-left:6px solid #EF4444;
+
+}
+
+
+/* ==========================================================
+   BADGES
+========================================================== */
+
+.badge{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+}
+
+.easy{
+
+    background:#10B98120;
+
+    color:#10B981;
+
+}
+
+.medium{
+
+    background:#F59E0B20;
+
+    color:#F59E0B;
+
+}
+
+.hard{
+
+    background:#EF444420;
+
+    color:#EF4444;
+
+}
+
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+footer{
+
+    padding:70px 0;
+
+    text-align:center;
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    margin-top:80px;
+
+}
+
+footer p{
+
+    color:var(--text-muted);
+
+}
+
+/* ==========================================
+      QUIZ PREVIEW
+========================================== */
+
+.quiz-preview{
+
+    width:430px;
+
+    padding:30px;
+
+}
+
+.preview-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.timer-mini{
+
+    background:#111827;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    color:#10B981;
+
+    font-weight:600;
+
+}
+
+.question-number{
+
+    color:var(--text-muted);
+
+    margin-bottom:15px;
+
+}
+
+.preview-question{
+
+    margin-bottom:25px;
+
+}
+
+.option-card{
+
+    padding:16px;
+
+    border-radius:14px;
+
+    background:rgba(255,255,255,.05);
+
+    margin-bottom:15px;
+
+    border:1px solid transparent;
+
+    transition:.3s;
+
+}
+
+.option-card:hover{
+
+    border-color:#3B82F6;
+
+}
+
+.active-option{
+
+    background:rgba(59,130,246,.15);
+
+    border:1px solid #3B82F6;
+
+}
+
+.progress-title{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin:25px 0 10px;
+
+}
+
+.difficulty-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:25px;
+
+}
+
+/* ===========================================
+        LOGIN PAGE
+=========================================== */
+
+.login-section{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding-top:100px;
+
+}
+
+.login-card{
+
+    width:450px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.45);
+
+}
+
+.login-header{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.login-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:35px;
+
+    color:white;
+
+    background:linear-gradient(135deg,#3B82F6,#7C3AED);
+
+}
+
+.login-header p{
+
+    margin-top:10px;
+
+}
+
+.login-options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+    font-size:.9rem;
+
+}
+
+.login-options a{
+
+    color:#3B82F6;
+
+}
+
+.login-btn{
+
+    width:100%;
+
+    height:55px;
+
+    font-size:18px;
+
+}
+
+.login-footer{
+
+    text-align:center;
+
+    margin-top:30px;
+
+}
+
+.login-footer a{
+
+    color:#3B82F6;
+
+    font-weight:600;
+
+}
+/* ==========================================
+   REGISTER PAGE
+========================================== */
+
+.terms-box{
+
+    margin:20px 0;
+
+}
+
+.checkbox-container{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:var(--text-secondary);
+
+    font-size:14px;
+
+    cursor:pointer;
+
+    line-height:1.5;
+
+}
+
+.checkbox-container input{
+
+    width:18px;
+
+    height:18px;
+
+    accent-color:var(--primary);
+
+    cursor:pointer;
+
+}
+
+.checkbox-container a{
+
+    color:var(--primary);
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.checkbox-container a:hover{
+
+    color:var(--secondary);
+
+}
+.password-strength{
+
+    margin-bottom:25px;
+
+}
+
+.strength-bar{
+
+    width:100%;
+
+    height:8px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    margin-bottom:8px;
+
+}
+
+#strengthFill{
+
+    width:0%;
+
+    height:100%;
+
+    background:#ef4444;
+
+    transition:.4s;
+
+}
+
+#strengthText{
+
+    color:var(--text-muted);
+
+    font-size:13px;
+
+}
+.security-note{
+
+    margin-top:25px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:var(--text-muted);
+
+    font-size:14px;
+
+}
+
+.security-note i{
+
+    color:#22c55e;
+
+}
+.input-group{
+
+    margin-bottom:20px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:var(--text-secondary);
+
+    font-weight:500;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:14px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:rgba(255,255,255,.04);
+
+    color:white;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.input-group input::placeholder{
+
+    color:#94A3B8;
+
+}
+
+.input-group input:focus{
+
+    outline:none;
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 20px rgba(59,130,246,.25);
+
+}
+.login-card{
+
+    transition:.35s;
+
+}
+
+.login-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 30px 70px rgba(0,0,0,.45);
+
+}
+.login-btn{
+
+    margin-top:15px;
+
+    transition:.35s;
+
+}
+
+.login-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+@media(max-width:768px){
+
+.login-card{
+
+    width:95%;
+
+    padding:30px;
+
+}
+
+.login-options{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.checkbox-container{
+
+    align-items:flex-start;
+
+}
+
+}
+.password-wrapper{
+
+    position:relative;
+
+}
+
+.password-wrapper input{
+
+    padding-right:50px;
+
+}
+
+.toggle-password{
+
+    position:absolute;
+
+    right:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    cursor:pointer;
+
+    color:#94A3B8;
+
+    transition:.3s;
+
+}
+
+.toggle-password:hover{
+
+    color:var(--primary);
+
+}
+/* ==========================================
+   PROFILE PAGE
+========================================== */
+
+.profile-progress{
+
+    margin-bottom:30px;
+
+}
+
+.profile-progress p{
+
+    text-align:center;
+
+    margin-top:12px;
+
+    color:var(--text-secondary);
+
+}
+
+.row{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.row .input-group{
+
+    flex:1;
+
+}
+
+.button-group{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:30px;
+
+}
+
+select{
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:14px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:rgba(255,255,255,.04);
+
+    color:white;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+select:focus{
+
+    outline:none;
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 20px rgba(59,130,246,.25);
+
+}
+
+select option{
+
+    background:#111827;
+
+    color:white;
+
+}
+
+@media(max-width:768px){
+
+.row{
+
+    flex-direction:column;
+
+}
+
+.button-group{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.button-group button{
+
+    width:100%;
+
+}
+
+}
+/* ==========================================
+        PROFILE STEP 3
+========================================== */
+
+#step3 h3{
+
+    margin-bottom:25px;
+
+}
+
+#step2 h3{
+
+    margin-bottom:25px;
+
+}
+
+#step1 h3{
+
+    margin-bottom:25px;
+
+}
+
+.button-group .btn{
+
+    min-width:180px;
+
+}
+
+#saveProfile{
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+#saveProfile i{
+
+    margin-right:8px;
+
+}
+
+.profile-progress .progress{
+
+    margin-bottom:10px;
+
+}
+
+.login-card{
+
+    max-width:650px;
+
+}
+/* ==========================================
+        DASHBOARD
+========================================== */
+
+.dashboard-layout{
+
+display:flex;
+
+min-height:100vh;
+
+background:var(--background);
+
+}
+
+.sidebar{
+
+width:260px;
+
+background:rgba(15,23,42,.95);
+
+border-right:1px solid rgba(255,255,255,.08);
+
+padding:30px 20px;
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+bottom:0;
+
+}
+
+.sidebar-logo{
+
+font-size:28px;
+
+font-weight:700;
+
+margin-bottom:50px;
+
+color:white;
+
+}
+
+.sidebar-logo span{
+
+color:var(--primary);
+
+}
+
+.sidebar-menu{
+
+list-style:none;
+
+}
+
+.sidebar-menu li{
+
+padding:16px;
+
+margin-bottom:12px;
+
+border-radius:12px;
+
+cursor:pointer;
+
+transition:.3s;
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+color:var(--text-secondary);
+
+}
+
+.sidebar-menu li:hover{
+
+background:rgba(59,130,246,.15);
+
+color:white;
+
+}
+
+.sidebar-menu .active{
+
+background:var(--primary);
+
+color:white;
+
+}
+
+.dashboard-main{
+
+margin-left:260px;
+
+padding:40px;
+
+width:100%;
+
+}
+
+.dashboard-topbar{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:30px;
+
+}
+
+.top-icons{
+
+display:flex;
+
+gap:20px;
+
+font-size:24px;
+
+color:white;
+
+}
+
+.welcome-card{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:30px;
+
+}
+
+.stats-grid{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+}
+
+.stat-card{
+
+text-align:center;
+
+padding:30px;
+
+}
+
+.stat-card i{
+
+font-size:30px;
+
+margin-bottom:20px;
+
+color:var(--primary);
+
+}
+
+.stat-card h2{
+
+font-size:34px;
+
+margin-bottom:10px;
+
+}
+
+@media(max-width:992px){
+
+.sidebar{
+
+display:none;
+
+}
+
+.dashboard-main{
+
+margin-left:0;
+
+padding:20px;
+
+}
+
+.stats-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:650px){
+
+.stats-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.dashboard-topbar{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:20px;
+
+}
+
+.welcome-card{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:20px;
+
+}
+}
+/* ==========================================
+        DASHBOARD STAGE 2
+========================================== */
+
+.dashboard-grid{
+
+display:grid;
+
+grid-template-columns:2fr 1fr;
+
+gap:25px;
+
+margin-top:35px;
+
+}
+
+.dashboard-left{
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+}
+
+.dashboard-right{
+
+display:flex;
+
+}
+
+.section-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+.progress-circle{
+
+display:flex;
+
+justify-content:center;
+
+}
+
+.circle{
+
+width:170px;
+
+height:170px;
+
+border-radius:50%;
+
+border:12px solid var(--primary);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:34px;
+
+font-weight:bold;
+
+color:white;
+
+box-shadow:0 0 30px rgba(59,130,246,.4);
+
+}
+
+.activity-list{
+
+list-style:none;
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+.activity-list li{
+
+padding:12px;
+
+border-left:4px solid var(--primary);
+
+background:rgba(255,255,255,.04);
+
+border-radius:10px;
+
+}
+
+.assessment-card{
+
+height:100%;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+}
+
+.assessment-info{
+
+display:flex;
+
+justify-content:space-between;
+
+}
+
+.assessment-info div{
+
+text-align:center;
+
+flex:1;
+
+}
+
+.levels{
+
+display:flex;
+
+justify-content:center;
+
+gap:12px;
+
+flex-wrap:wrap;
+
+}
+
+.start-btn{
+
+width:100%;
+
+padding:18px;
+
+font-size:18px;
+
+font-weight:700;
+
+text-align:center;
+
+}
+
+.start-btn:hover{
+
+transform:translateY(-4px);
+
+}
+
+@media(max-width:992px){
+
+.dashboard-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/*=============================================
+        STAGE 3
+==============================================*/
+
+.dashboard-date{
+
+margin-bottom:20px;
+
+color:var(--text-secondary);
+
+font-size:15px;
+
+}
+
+.chart-box{
+
+position:relative;
+
+width:220px;
+
+margin:auto;
+
+}
+
+.chart-center{
+
+position:absolute;
+
+top:50%;
+
+left:50%;
+
+transform:translate(-50%,-50%);
+
+font-size:34px;
+
+font-weight:bold;
+
+}
+
+.badge-grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:20px;
+
+}
+
+.achievement{
+
+background:rgba(255,255,255,.04);
+
+padding:25px;
+
+border-radius:16px;
+
+text-align:center;
+
+font-size:34px;
+
+transition:.35s;
+
+cursor:pointer;
+
+}
+
+.achievement small{
+
+display:block;
+
+margin-top:10px;
+
+font-size:13px;
+
+}
+
+.achievement:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 15px 35px rgba(59,130,246,.25);
+
+}
+
+.locked{
+
+opacity:.45;
+
+}
+
+.notification{
+
+padding:14px;
+
+background:rgba(255,255,255,.05);
+
+margin-bottom:15px;
+
+border-left:4px solid var(--primary);
+
+border-radius:10px;
+
+transition:.3s;
+
+}
+
+.notification:hover{
+
+background:rgba(59,130,246,.12);
+
+transform:translateX(8px);
+
+}
+/*=========================
+INSTRUCTIONS PAGE
+==========================*/
+
+.instruction-container{
+
+max-width:1200px;
+
+margin:auto;
+
+padding:40px;
+
+}
+
+.instruction-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:40px;
+
+}
+
+.candidate-mini{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+font-size:18px;
+
+}
+
+.instruction-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:30px;
+
+}
+
+@media(max-width:768px){
+
+.instruction-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/*=========================================
+        INSTRUCTION STAGE 2
+=========================================*/
+
+.rules-card{
+
+margin-top:35px;
+
+}
+
+.rules-list{
+
+list-style:none;
+
+margin-top:25px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:18px;
+
+}
+
+.rules-list li{
+
+display:flex;
+
+align-items:flex-start;
+
+gap:15px;
+
+padding:15px;
+
+background:rgba(255,255,255,.04);
+
+border-left:4px solid var(--primary);
+
+border-radius:12px;
+
+transition:.3s;
+
+}
+
+.rules-list li:hover{
+
+transform:translateX(8px);
+
+background:rgba(59,130,246,.10);
+
+}
+
+.rules-list i{
+
+color:var(--primary);
+
+margin-top:3px;
+
+}
+
+.warning-card{
+
+margin-top:30px;
+
+border:1px solid rgba(245,158,11,.35);
+
+background:rgba(245,158,11,.08);
+
+}
+
+.warning-card h3{
+
+color:#F59E0B;
+
+}
+
+.warning-card p{
+
+margin-bottom:14px;
+
+}
+
+.agreement-section{
+
+margin-top:35px;
+
+}
+
+.agree-label{
+
+display:flex;
+
+align-items:flex-start;
+
+gap:15px;
+
+cursor:pointer;
+
+font-size:16px;
+
+line-height:1.7;
+
+}
+
+.agree-label input{
+
+width:22px;
+
+height:22px;
+
+margin-top:4px;
+
+accent-color:var(--primary);
+
+}
+
+.start-section{
+
+margin-top:35px;
+
+text-align:center;
+
+}
+
+#beginBtn{
+
+padding:18px 45px;
+
+font-size:18px;
+
+min-width:280px;
+
+opacity:.5;
+
+cursor:not-allowed;
+
+transition:.3s;
+
+}
+
+#beginBtn.enabled{
+
+opacity:1;
+
+cursor:pointer;
+
+}
+/*==================================
+        ASSESSMENT PAGE
+==================================*/
+
+.assessment-layout{
+
+display:flex;
+
+min-height:100vh;
+
+background:var(--background);
+
+}
+
+.assessment-sidebar{
+
+width:300px;
+
+background:#0F172A;
+
+padding:30px;
+
+border-right:1px solid rgba(255,255,255,.08);
+
+}
+
+.student-box{
+
+text-align:center;
+
+margin:40px 0;
+
+}
+
+.student-box i{
+
+color:var(--primary);
+
+margin-bottom:15px;
+
+}
+
+.round-card,
+
+.progress-card{
+
+margin-top:30px;
+
+padding:20px;
+
+background:rgba(255,255,255,.05);
+
+border-radius:16px;
+
+}
+
+.assessment-main{
+
+flex:1;
+
+padding:40px;
+
+}
+
+.assessment-header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:35px;
+
+}
+
+.timer-box{
+
+padding:15px 25px;
+
+border-radius:12px;
+
+background:rgba(59,130,246,.15);
+
+font-size:22px;
+
+font-weight:bold;
+
+display:flex;
+
+gap:10px;
+
+align-items:center;
+
+}
+
+.question-card{
+
+padding:35px;
+
+}
+
+.question-number{
+
+color:var(--primary);
+
+font-weight:bold;
+
+}
+
+.question-text{
+
+margin:25px 0;
+
+}
+
+.options{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.option{
+
+padding:18px;
+
+border:1px solid rgba(255,255,255,.1);
+
+border-radius:12px;
+
+cursor:pointer;
+
+display:flex;
+
+gap:15px;
+
+transition:.3s;
+
+}
+
+.option:hover{
+
+border-color:var(--primary);
+
+background:rgba(59,130,246,.08);
+
+}
+
+.navigation-buttons{
+
+margin-top:35px;
+
+display:flex;
+
+justify-content:space-between;
+
+}
+
+@media(max-width:992px){
+
+.assessment-layout{
+
+flex-direction:column;
+
+}
+
+.assessment-sidebar{
+
+width:100%;
+
+}
+
+}
+/*=============================
+QUESTION PALETTE
+=============================*/
+
+.palette-card{
+
+margin-top:35px;
+
+background:rgba(255,255,255,.05);
+
+padding:20px;
+
+border-radius:18px;
+
+}
+
+.question-palette{
+
+display:grid;
+
+grid-template-columns:repeat(5,1fr);
+
+gap:12px;
+
+margin-top:20px;
+
+}
+
+.palette-btn{
+
+height:45px;
+
+border:none;
+
+border-radius:10px;
+
+background:#1E293B;
+
+color:white;
+
+cursor:pointer;
+
+transition:.3s;
+
+font-weight:bold;
+
+}
+
+.palette-btn:hover{
+
+background:#2563EB;
+
+}
+
+.palette-btn.active{
+
+background:#3B82F6;
+
+}
+
+.palette-btn.answered{
+
+background:#10B981;
+
+}

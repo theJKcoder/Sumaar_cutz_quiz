@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../frontend/assets/logo/logo1.jpeg">
+
+    <title>Sumaar Quiz Contest | Register</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/theme.css">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Background Glow -->
+
+    <div class="bg-circle bg1"></div>
+    <div class="bg-circle bg2"></div>
+
+    <!-- Navbar -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+
+                Sumaar<span>Quiz</span>Contest
+
+            </a>
+
+            <a href="index.html" class="btn btn-secondary">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back Home
+
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Register Section -->
+
+    <section class="login-section">
+
+        <div class="login-card zoom-in">
+
+            <div class="login-header">
+
+                <div class="login-icon">
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                </div>
+
+                <h2>Create Assessment Account</h2>
+
+                <p>
+
+                    Register to begin your assessment journey
+
+                </p>
+
+            </div>
+
+            <form id="registerForm">
+
+                <!-- Full Name -->
+
+                <div class="input-group">
+
+                    <label for="fullname">
+
+                        Full Name
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required>
+
+                </div>
+
+                <!-- Email -->
+
+                <div class="input-group">
+
+                    <label for="email">
+
+                        Email Address
+
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+                <!-- Password -->
+
+                <div class="input-group">
+
+                    <label>Password</label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Create a password"
+                            required>
+
+                        <i class="fa-solid fa-eye toggle-password"
+                        id="togglePassword"></i>
+
+                    </div>
+
+                </div>
+
+                <!-- Confirm Password -->
+
+                <div class="input-group">
+
+                    <label>Confirm Password</label>
+
+                    <div class="password-wrapper">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm your password"
+                            required>
+
+                        <i class="fa-solid fa-eye toggle-password"
+                        id="toggleConfirm"></i>
+
+                    </div>
+
+                </div>
+
+                <!-- ========================================= -->
+                <!-- TERMS & CONDITIONS -->
+                <!-- ========================================= -->
+
+                <div class="terms-box">
+
+                    <label class="checkbox-container">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            required>
+
+                        <span class="checkmark"></span>
+
+                        I agree to the
+                        <a href="#">Terms & Conditions</a>
+                        and
+                        <a href="#">Privacy Policy</a>
+
+                    </label>
+
+                </div>
+
+                <!-- Password Strength -->
+
+                <div class="password-strength">
+
+                    <div class="strength-bar">
+
+                        <div id="strengthFill"></div>
+
+                    </div>
+
+                    <small id="strengthText">
+
+                        Password Strength
+
+                    </small>
+                    <br>
+                </div>
+
+                <!-- Register Button -->
+
+                <button
+                    type="submit"
+                    class="btn btn-primary login-btn glow">
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                    Create Assessment Account
+
+                </button>
+
+                </form>
+
+                <!-- ========================================= -->
+                <!-- LOGIN LINK -->
+                <!-- ========================================= -->
+
+                <div class="login-footer">
+
+                    Already have an account?
+
+                    <a href="login.html">
+
+                        Login Here
+
+                    </a>
+
+                </div>
+
+                <!-- ========================================= -->
+                <!-- SECURITY INFO -->
+                <!-- ========================================= -->
+
+                <div class="security-note">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    Your information is securely stored and encrypted.
+
+                </div>
+                        </div>
+
+                    </section>
+<script src="js/register.js"></script>
+</body>
+
+</html>

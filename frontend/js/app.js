@@ -1,0 +1,1 @@
+console.log("Sumaar Quiz Contest Loaded Successfully");

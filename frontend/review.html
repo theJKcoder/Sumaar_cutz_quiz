@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../frontend/assets/logo/logo1.jpeg">
+
+    <title>Sumaar Quiz Contest | Review</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/theme.css">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+<!-- ===================================== -->
+<!-- SIDEBAR -->
+<!-- ===================================== -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-logo">
+
+        Sumaar<span>Quiz</span><br>Contest
+
+    </div>
+
+    <ul class="sidebar-menu">
+
+        <li onclick="location.href='dashboard.html'">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li onclick="location.href='myprofile.html'">
+                <i class="fa-solid fa-user"></i>
+                My Profile
+            </a>
+        </li>
+
+        <li onclick="location.href='results.html'">
+                <i class="fa-solid fa-chart-line"></i>
+                Results
+            </a>
+        </li>
+
+        <li onclick="location.href='review.html'">
+
+            <i class="fa-solid fa-file-circle-check"></i>
+
+            Review
+
+        </li>
+
+        <!-- <li onclick="location.href='certificate.html'">
+                <i class="fa-solid fa-award"></i>
+                Certificate
+            </a>
+        </li>
+
+        <li onclick="location.href='settings.html'">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li> -->
+        <li onclick="logout()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+<div class="dashboard-main">
+
+    <!-- TOP BAR -->
+
+    <header class="dashboard-topbar">
+
+        <div>
+
+            <h2>Assessment Review</h2>
+
+            <p>Review your answers after completing the assessment.</p>
+
+        </div>
+
+        <div class="top-icons">
+
+            <i class="fa-solid fa-bell"></i>
+
+            <i class="fa-solid fa-circle-user"></i>
+
+        </div>
+
+    </header>
+
+    <!-- REVIEW SUMMARY -->
+
+    <div class="card">
+
+        <h2>Assessment Review</h2>
+
+        <br>
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+
+                <h2 id="wrongCount">0</h2>
+
+                <p>Wrong Answers</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2 id="correctCount">0</h2>
+
+                <p>Correct Answers</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2 id="accuracy">0%</h2>
+
+                <p>Accuracy</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <br>
+
+    <div id="reviewContainer">
+
+    </div>
+    <br>
+
+    <!-- QUESTION REVIEW -->
+
+    
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/round1Questions.js"></script>
+<script src="js/round2Questions.js"></script>
+<script src="js/round3Questions.js"></script>
+
+<script src="js/review.js"></script>
+<script src="js/logout.js"></script>
+
+</body>
+
+</html>

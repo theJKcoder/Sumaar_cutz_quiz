@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="../frontend/assets/logo/logo1.jpeg">
+
+    <title>Sumaar Quiz Contest | Candidate Profile </title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/theme.css">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Background -->
+
+<div class="bg-circle bg1"></div>
+<div class="bg-circle bg2"></div>
+
+<!-- Navbar -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+        <a href="index.html"
+           class="logo">
+
+            SUMAAR<span>QUIZ</span>CONTEST
+
+        </a>
+
+    </div>
+
+</header>
+
+<!-- Profile Section -->
+
+<section class="login-section">
+
+<div class="login-card zoom-in">
+
+<div class="login-header">
+
+<div class="login-icon">
+
+<i class="fa-solid fa-id-card"></i>
+
+</div>
+
+<h2>
+
+Complete Your Profile
+
+</h2>
+
+<p>
+
+Please complete your information before starting the assessment.
+
+</p>
+
+</div>
+
+<!-- Progress -->
+
+<div class="profile-progress">
+
+<div class="progress">
+
+<div class="progress-fill"
+
+style="width:33%;">
+
+</div>
+
+</div>
+
+<p>
+
+Step 1 of 3
+
+</p>
+
+</div>
+
+<!-- STEP 1 -->
+
+<div id="step1">
+
+<h3>
+
+Personal Information
+
+</h3>
+
+<div class="input-group">
+
+<label>
+
+Full Name
+
+</label>
+
+<input
+type="text"
+id="fullName"
+placeholder="Enter Full Name">
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Mobile Number
+
+</label>
+
+<input
+type="tel"
+id="mobile"
+placeholder="Enter Mobile Number">
+
+</div>
+
+<div class="input-group">
+
+<label>
+
+Gender
+
+</label>
+
+<select id="gender">
+
+<option value="">
+
+Select Gender
+
+</option>
+
+<option>
+
+Male
+
+</option>
+
+<option>
+
+Female
+
+</option>
+
+<option>
+
+Other
+
+</option>
+
+</select>
+
+</div>
+
+<button
+class="btn btn-primary login-btn"
+id="next1">
+
+Next →
+
+</button>
+
+</div>
+
+<!-- ========================================= -->
+<!-- STEP 2 : ACADEMIC DETAILS -->
+<!-- ========================================= -->
+
+<div id="step2" style="display:none;">
+
+    <h3>
+
+        Academic Information
+
+    </h3>
+
+    <!-- Register Number -->
+
+    <div class="input-group">
+
+        <label>
+
+            Register Number
+
+        </label>
+
+        <input
+            type="text"
+            id="registerNo"
+            placeholder="Enter Register Number">
+
+    </div>
+
+    <!-- College -->
+
+    <div class="input-group">
+
+        <label>
+
+            College Name
+
+        </label>
+
+        <input
+            type="text"
+            id="college"
+            placeholder="Enter College Name">
+
+    </div>
+
+    <!-- Department -->
+
+    <div class="input-group">
+
+        <label>
+
+            Department
+
+        </label>
+
+        <select id="department">
+
+            <option value="">Select Department</option>
+
+            <option>Information Technology</option>
+
+            <option>Computer Science Engineering</option>
+
+            <option>Artificial Intelligence & Data Science</option>
+
+            <option>Electronics & Communication</option>
+
+            <option>Electrical & Electronics</option>
+
+            <option>Mechanical Engineering</option>
+
+            <option>Civil Engineering</option>
+
+            <option>Biomedical Engineering</option>
+
+        </select>
+
+    </div>
+
+    <!-- Year & Section -->
+
+    <div class="row">
+
+        <div class="input-group">
+
+            <label>
+
+                Year
+
+            </label>
+
+            <select id="year">
+
+                <option value="">Select Year</option>
+
+                <option>I Year</option>
+
+                <option>II Year</option>
+
+                <option>III Year</option>
+
+                <option>IV Year</option>
+
+            </select>
+
+        </div>
+
+        <div class="input-group">
+
+            <label>
+
+                Section
+
+            </label>
+
+            <select id="section">
+
+                <option value="">Select Section</option>
+
+                <option>A</option>
+                <option>B</option>
+                <option>C</option>
+                <option>D</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="button-group">
+
+        <button
+            type="button"
+            class="btn btn-secondary"
+            id="previous1">
+
+            ← Previous
+
+        </button>
+
+        <button
+            type="button"
+            class="btn btn-primary"
+            id="next2">
+
+            Next →
+
+        </button>
+
+    </div>
+
+</div>
+<!-- ========================================= -->
+<!-- STEP 3 : ASSESSMENT PREFERENCES -->
+<!-- ========================================= -->
+
+<div id="step3" style="display:none;">
+
+    <h3>
+
+        Assessment Preferences
+
+    </h3>
+
+    <!-- Assessment Category -->
+
+    <div class="input-group">
+
+        <label>
+
+            Assessment Category
+
+        </label>
+
+        <select id="assessmentCategory">
+
+            <option value="">Select Assessment</option>
+
+            <option>Aptitude Assessment</option>
+
+            <option>Programming Assessment</option>
+
+            <option>Logical Reasoning</option>
+
+            <option>Technical Interview</option>
+
+            <option>Mixed Assessment</option>
+
+        </select>
+
+    </div>
+
+    <!-- Preferred Language -->
+
+    <div class="input-group">
+
+        <label>
+
+            Preferred Programming Language
+
+        </label>
+
+        <select id="language">
+
+            <option value="">Select Language</option>
+
+            <option>Java</option>
+
+            <option>C</option>
+
+            <option>C++</option>
+
+            <option>Python</option>
+
+            <option>JavaScript</option>
+
+        </select>
+
+    </div>
+
+    <!-- Difficulty -->
+
+    <div class="input-group">
+
+        <label>
+
+            Assessment Difficulty
+
+        </label>
+
+        <select id="difficulty">
+
+            <option>Automatic (Easy → Medium → Hard)</option>
+
+        </select>
+
+    </div>
+
+    <!-- Declaration -->
+
+    <div class="terms-box">
+
+        <label class="checkbox-container">
+
+            <input
+                type="checkbox"
+                id="confirmDetails">
+
+            <span class="checkmark"></span>
+
+            I confirm that all the above information is correct.
+
+        </label>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="button-group">
+
+        <button
+            type="button"
+            class="btn btn-secondary"
+            id="previous2">
+
+            ← Previous
+
+        </button>
+
+        <button
+            type="submit"
+            class="btn btn-primary glow"
+            id="saveProfile">
+
+            <i class="fa-solid fa-floppy-disk"></i>
+
+            Save & Continue
+
+        </button>
+
+    </div>
+
+</div>
+</div>
+
+</section>
+
+<script src="js/profile.js"></script>
+
+</body>
+
+</html>

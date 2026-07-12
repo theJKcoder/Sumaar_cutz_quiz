@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    
+    <link rel="icon" type="image/x-icon" href="../frontend/assets/logo/logo1.jpeg">
+    <title>Sumaar Quiz Contest | Dashboard</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/theme.css">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+<!-- ===================================== -->
+<!-- SIDEBAR -->
+<!-- ===================================== -->
+
+<aside class="sidebar">
+
+    <div class="sidebar-logo">
+
+        <a href="index.html" class="sidebar-logo">
+        Sumaar<span>Quiz</span><br>Contest</a>
+
+    </div>
+
+    <ul class="sidebar-menu">
+
+        <li onclick="location.href='dashboard.html'">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li onclick="location.href='myprofile.html'">
+                <i class="fa-solid fa-user"></i>
+                My Profile
+            </a>
+        </li>
+
+        <li onclick="location.href='results.html'">
+                <i class="fa-solid fa-chart-line"></i>
+                Results
+            </a>
+        </li>
+
+        <li onclick="location.href='review.html'">
+
+            <i class="fa-solid fa-file-circle-check"></i>
+
+            Review
+
+        </li>
+
+        <!-- <li onclick="location.href='certificate.html'">
+                <i class="fa-solid fa-award"></i>
+                Certificate
+            </a>
+        </li>
+
+        <li onclick="location.href='settings.html'">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </a>
+        </li> -->
+
+         <li onclick="logout()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </li>
+
+    </ul>
+
+</aside>
+
+<!-- ===================================== -->
+<!-- MAIN CONTENT -->
+<!-- ===================================== -->
+
+<div class="dashboard-main">
+
+<!-- TOP BAR -->
+
+<header class="dashboard-topbar">
+
+<div>
+
+<h2>
+
+Welcome Back,
+
+<span id="studentName">
+
+Student
+
+</span>
+
+👋
+
+</h2>
+
+<p>
+
+Let's continue your learning journey.
+
+</p>
+
+</div>
+
+<div class="top-icons">
+
+<i class="fa-solid fa-bell"></i>
+
+<i class="fa-solid fa-circle-user"></i>
+
+</div>
+<div class="dashboard-date">
+
+    <span id="liveDate">
+
+        Monday, 14 July 2026
+
+    </span>
+
+</div>
+</header>
+
+<!-- WELCOME CARD -->
+
+<section class="welcome-card card">
+
+<div>
+
+<h2>
+
+Ready for Today's Assessment?
+
+</h2>
+
+<p>
+
+Complete all three rounds and unlock your certificate.
+
+</p>
+
+</div>
+
+<div>
+
+<span class="badge easy">
+
+Not Attempted
+
+</span>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats-grid">
+
+<div class="card stat-card">
+
+<i class="fa-solid fa-file-lines"></i>
+
+<h2>
+
+0
+
+</h2>
+
+<p>
+
+Assessments
+
+</p>
+
+</div>
+
+<div class="card stat-card">
+
+<i class="fa-solid fa-trophy"></i>
+
+<h2>
+
+--
+
+</h2>
+
+<p>
+
+Best Score
+
+</p>
+
+</div>
+
+<div class="card stat-card">
+
+<i class="fa-solid fa-bullseye"></i>
+
+<h2>
+
+--
+
+</h2>
+
+<p>
+
+Accuracy
+
+</p>
+
+</div>
+
+<div class="card stat-card">
+
+<i class="fa-solid fa-medal"></i>
+
+<h2>
+
+0
+
+</h2>
+
+<p>
+
+Achievements
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- DASHBOARD CONTENT -->
+<!-- ===================================== -->
+
+<div class="dashboard-grid">
+
+    <!-- LEFT COLUMN -->
+
+    <div class="dashboard-left">
+
+        <!-- Progress -->
+
+        <div class="card">
+
+            <div class="section-header">
+
+                <h3>
+
+                    Assessment Progress
+
+                </h3>
+
+                <span class="badge easy">
+
+                    Not Started
+
+                </span>
+
+            </div>
+
+            <br>
+
+            <div class="chart-box">
+
+                <canvas id="progressChart"></canvas>
+
+                <div class="chart-center">
+
+                    <span id="progressValue">
+
+                        0%
+
+                    </span>
+
+                </div>
+
+            </div>
+
+            <br>
+
+            <div class="progress">
+
+                <div class="progress-fill"
+
+                     style="width:0%;">
+
+                </div>
+
+            </div>
+
+            <br>
+
+            <p>
+
+                Complete all 3 rounds to unlock your certificate.
+
+            </p>
+
+        </div>
+
+        <!-- Activity -->
+
+        <div class="card activity-card">
+
+            <div class="section-header">
+
+                <h3>
+
+                    Recent Activity
+
+                </h3>
+
+            </div>
+
+            <br>
+
+            <ul class="activity-list">
+
+                <li>
+
+                    ✅ Account Created
+
+                </li>
+
+                <li>
+
+                    ✅ Logged In Successfully
+
+                </li>
+
+                <li>
+
+                    ✅ Candidate Profile Completed
+
+                </li>
+
+                <li>
+
+                    ⏳ Waiting to Start Assessment
+
+                </li>
+
+            </ul>
+
+        </div>
+        <div class="card">
+
+            <div class="section-header">
+
+                <h3>
+
+                    Achievement Badges
+
+                </h3>
+
+            </div>
+
+            <br>
+
+            <div class="badge-grid">
+
+                <div class="achievement locked">
+
+                    🏆
+
+                    <small>
+
+                        Top Performer
+
+                    </small>
+
+                </div>
+
+                <div class="achievement locked">
+
+                    ⚡
+
+                    <small>
+
+                        Speed Master
+
+                    </small>
+
+                </div>
+
+                <div class="achievement locked">
+
+                    🎯
+
+                    <small>
+
+                        Accuracy King
+
+                    </small>
+
+                </div>
+
+                <div class="achievement locked">
+
+                    💎
+
+                    <small>
+
+                        Elite Rank
+
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+
+    <div class="dashboard-right">
+
+        <div class="card assessment-card">
+
+            <span class="badge medium">
+
+                Upcoming Assessment
+
+            </span>
+
+            <h2>
+
+                Programming + Aptitude
+
+            </h2>
+
+            <br>
+
+            <div class="assessment-info">
+
+                <div>
+
+                    <strong>Questions</strong>
+
+                    <p>30</p>
+
+                </div>
+
+                <div>
+
+                    <strong>Duration</strong>
+
+                    <p>30 Minutes</p>
+
+                </div>
+
+            </div>
+
+            <br>
+
+            <div class="assessment-info">
+
+                <div>
+
+                    <strong>Rounds</strong>
+
+                    <p>3</p>
+
+                </div>
+
+                <div>
+
+                    <strong>Passing</strong>
+
+                    <p>50%</p>
+
+                </div>
+
+            </div>
+
+            <br>
+
+            <div class="levels">
+
+                <span class="badge easy">
+
+                    Easy
+
+                </span>
+
+                <span class="badge medium">
+
+                    Medium
+
+                </span>
+
+                <span class="badge hard">
+
+                    Hard
+
+                </span>
+
+            </div>
+
+            <br>
+
+            <a href="instructions.html"
+
+               class="btn btn-primary pulse start-btn">
+
+                ▶ Start Assessment
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/logout.js"></script>
+
+</body>
+
+</html>
